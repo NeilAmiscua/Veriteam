@@ -1,4 +1,12 @@
 # Veriteam
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+
 
 ## About
 We are from the section Lithium who are taking the course of Computer Science 3 under Sir Kyle Enorio. Furthermore, we are grade 9 students and we like verity.
