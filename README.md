@@ -1,7 +1,7 @@
 # Veriteam
 
 ## About
-We are grade 9 students taking Computer Science 3
+We are grade 9 students and we like verity
 
 ## Members
 
