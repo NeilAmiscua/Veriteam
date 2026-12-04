@@ -12,6 +12,12 @@ main
 | Neil Amiscua | Repo Owner | [nailcarstain](https://github.com) |
 | Albert Capana | Collaborator | [Sylvy](https://github.com) |
 
+## Meeting Schedule
+
+| Day | Time |
+| :--- | :--- |
+| Wednesday | 8:00 PM – 10:00 PM |
+| Saturday | 8:00 AM – 10:00 AM |
 
 ## Contact
 Ask us questions through the Issues tab.
