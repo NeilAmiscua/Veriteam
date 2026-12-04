@@ -1,7 +1,7 @@
 # Veriteam
 
 ## About
-This repository is for our branching and merge conflict activity.
+We are grade 9 students taking Computer Science 3
 
 ## Members
 
