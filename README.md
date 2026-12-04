@@ -1,7 +1,7 @@
 # Veriteam
 
 ## About
-This repository is for our branching and merge conflict activity.
+We are from the section Lithium who are taking the course of Computer Science 3 under Sir Kyle Enorio.
 
 ## Members
 
