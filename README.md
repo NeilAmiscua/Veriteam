@@ -12,6 +12,12 @@ main
 | Neil Amiscua | Repo Owner | [nailcarstain](https://github.com) |
 | Albert Capana | Collaborator | [Sylvy](https://github.com) |
 
+## Tools We Use
+- GitHub
+- Visual Studio Code
+- Messenger
+
+
 
 ## Contact
 Ask us questions through the Issues tab.
