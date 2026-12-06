@@ -11,7 +11,6 @@
 ## About
 We are from the section Lithium who are taking the course of Computer Science 3 under Sir Kyle Enorio. Furthermore, we are grade 9 students and we like verity.
 
-main
 
 ## Members
 
