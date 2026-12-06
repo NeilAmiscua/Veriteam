@@ -16,8 +16,8 @@ We are from the section Lithium who are taking the course of Computer Science 3 
 
 | Name | Role | GitHub Username |
 | :--- | :--- | :--- |
-| Neil Amiscua | Repo Owner | [nailcarstain](https://github.com) |
-| Albert Capana | Collaborator | [Sylvy](https://github.com) |
+| Neil Amiscua | Repo Owner | [NeilAmiscua](https://github.com/NeilAmiscua)  |
+| Albert Capana | Collaborator | [Yvlys](https://github.com/Yvlys) |
 
 
 ## Tools We Use
